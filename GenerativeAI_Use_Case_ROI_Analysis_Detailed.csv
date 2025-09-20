@@ -1,0 +1,13 @@
+Use_Case,Primary_Industry,Avg_Implementation_Cost_Thousands,Annual_Savings_Thousands,ROI_Percentage,Payback_Period_Months,Adoption_Rate_Percentage,Success_Rate_Percentage,Implementation_Complexity
+Customer Service Automation,Financial Services,150,400,167,4.5,82,78,Medium
+Fraud Detection & Risk Assessment,Financial Services,300,800,167,4.5,75,85,High
+Content Generation & Marketing,Retail & Media,75,200,167,4.5,68,72,Low
+Predictive Maintenance,Manufacturing,250,600,140,5.0,70,75,High
+Drug Discovery & Development,Pharmaceuticals,500,1200,140,5.0,55,65,Very High
+Document Processing & Automation,Professional Services,100,350,250,3.4,72,80,Low
+Supply Chain Optimization,Retail & Manufacturing,200,500,150,4.8,65,70,High
+Code Generation & Development,Technology,125,300,140,5.0,85,88,Medium
+Medical Imaging & Diagnostics,Healthcare,400,900,125,5.3,45,68,Very High
+Algorithmic Trading,Financial Services,350,750,114,5.6,63,70,High
+Personalized Recommendations,Retail & E-commerce,80,250,213,3.8,87,82,Low
+Quality Control & Inspection,Manufacturing,180,450,150,4.8,58,73,Medium

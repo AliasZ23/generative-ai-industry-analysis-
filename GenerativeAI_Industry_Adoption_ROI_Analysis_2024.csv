@@ -1,0 +1,11 @@
+Industry,Adoption_Rate_2024,Production_Deployment,Market_Size_2024_Billions,Projected_CAGR,Avg_ROI_Percentage,Revenue_Increase_6plus_Percent,Primary_Use_Cases
+Healthcare,65,45,1.96,35.1,25,72,"Medical imaging, Drug discovery, Clinical documentation"
+Financial Services,78,63,45.2,32.8,50,90,"Fraud detection, Risk assessment, Customer service"
+Retail & E-commerce,75,55,18.5,28.5,30,87,"Personalization, Inventory optimization, Marketing"
+Manufacturing,70,50,12.3,25.3,35,78,"Predictive maintenance, Quality control, Supply chain"
+Technology & Telecommunications,80,70,28.7,30.2,45,82,"Code generation, Network optimization, Customer support"
+Pharmaceuticals,75,55,1.8,33.2,40,75,"Drug discovery, Clinical trials, Regulatory compliance"
+Media & Entertainment,68,48,8.9,26.7,28,69,"Content creation, Personalization, Automated production"
+Energy & Utilities,62,40,6.2,22.4,32,65,"Grid optimization, Predictive maintenance, Customer service"
+Professional Services,72,55,5.4,24.8,38,74,"Document automation, Client insights, Process optimization"
+Automotive,65,45,9.1,27.1,33,71,"Design optimization, Manufacturing, Customer experience"

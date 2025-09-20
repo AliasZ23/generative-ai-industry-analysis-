@@ -1,0 +1,11 @@
+Enterprise_Segment,Adoption_Rate_Percent,Production_Deployment_Percent,Avg_Investment_Millions,Organizations_Surveyed
+Large Enterprise (>$1B),85,65,50,150
+Mid-Market ($100M-$1B),72,48,15,200
+Small Business (<$100M),45,25,2,300
+Healthcare Providers,68,42,25,85
+Regional Banks,75,55,20,120
+Global Banks,90,75,100,45
+E-commerce Platforms,82,68,30,75
+Traditional Retail,65,45,12,110
+Manufacturing SME,58,35,8,180
+Tech Companies,95,80,75,95

@@ -1,0 +1,13 @@
+Company,Industry,Use_Case,ROI_Metric_Description,Quantified_Annual_Benefit,Implementation_Status,Investment_Level_Category
+Wells Fargo,Banking,Customer service assistant,245M interactions handled,245000000,Production,High
+Morgan Stanley,Financial Services,Research assistant,70K reports accessible,70000,Production,High
+Amazon,Retail,Ad image generation,40% CTR improvement,40,Production,Medium
+Walmart,Retail,Text to shop,Enhanced customer convenience,25,Pilot,Medium
+Pfizer,Pharmaceuticals,Drug discovery,18% faster drug development,18,Production,Very High
+JPMorgan Chase,Banking,Fraud detection,20% fraud reduction,20,Production,High
+Delta Air Lines,Transportation,Revenue optimization,8% revenue boost,8,Production,Medium
+Unilever,Consumer Goods,Content automation,Marketing automation efficiency,30,Scaling,Medium
+Mercado Libre,E-commerce,Developer productivity,60% productivity gain,60,Production,Low
+Lindex,Retail,Store operations,Employee assistance optimization,25,Production,Low
+Mayo Clinic,Healthcare,Clinical documentation,74% reduction in charting time,74,Production,High
+Kaiser Permanente,Healthcare,Patient care automation,Improved patient outcomes,35,Scaling,High

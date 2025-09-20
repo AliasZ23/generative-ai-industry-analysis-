@@ -1,0 +1,11 @@
+Cost_Category,Percentage_of_Total_Budget,Small_Enterprise_Cost_Thousands,Mid_Market_Cost_Thousands,Large_Enterprise_Cost_Thousands,Industry_Cost_Variation,Cost_Trend_2024_vs_2023
+Model Development & Training,25,25,125,1250,High in Pharmaceuticals,Decreasing
+Data Preparation & Cleaning,20,20,100,1000,High across All Industries,Stable
+Infrastructure & Compute Resources,18,18,90,900,High in Technology,Increasing
+Integration & Deployment,15,15,75,750,High in Manufacturing,Stable
+Staff Training & Change Management,12,12,60,600,High in Traditional Industries,Increasing
+Governance & Compliance,5,5,25,250,High in Regulated Sectors,Increasing
+Ongoing Maintenance & Updates,15,15,75,750,Medium across All Industries,Stable
+Security & Risk Management,8,8,40,400,High in Financial Services,Increasing
+Vendor & Licensing Fees,7,7,35,350,Varies by AI Model Type,Decreasing
+Hardware & Equipment Procurement,5,5,25,250,Low across All Industries,Stable
